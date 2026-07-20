@@ -5,32 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Portfolio Website">
     <title>Ian Park</title>
-    <link href="styles.css" rel="stylesheet">
-    <script async src="scratch.js"></script>
+    <link href="/styles.css" rel="stylesheet">
+    <script async src="/script.js"></script>
   </head>
   <body>
     <!-- nav bar -->
     <header>
-      <nav>
       <h1 id="navbar-name">Ian Park</h1> <!-- Remove this in  -->
       <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Blog</a></li>
-        <li><a href="#">Projects</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/projects/">Projects</a></li>
       </ul>
-      </nav>
     </header>
 
     <!-- main section -->
     <article>
       <!-- hero section -->
       <section id="hero">
-        <div>
-        <p class="descriptor">Computer Science @ University of Michigan</p>
-        <h2>Ian Park</h2>
-        <p class="descriptor">Early learn</p>
+        <div class="introduction">
+          <p class="descriptor"><span>Computer Science</span> <span>@ University of Michigan</span></p>
+          <h2>Ian Park</h2>
+          <!-- <p class="descriptor">Early learn</p> -->
+          <div class="hero-links">
+            <a href="https://www.github.com/gosapa/" target="_blank" class="btn btn-solid">Github</a>
+            <a href="#" target="_blank" class="btn btn-outline">Resume</a>
+          </div>
         </div>
-        <img id="hero-profile-pic" src="./assets/images/ip.jpeg" alt="placeholder"/>
+        <div class="image-container">
+          <img id="hero-profile-pic" src="/assets/images/ip.jpeg" alt="placeholder"/>
+        </div>
+      </section>
+      <section id="main-contents">
+
       </section>
     </article>
   </body>

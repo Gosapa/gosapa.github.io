@@ -1,29 +1,122 @@
-body {
-    padding: 0px;
-    margin: 0px;
+:root {
+    --bg: #F7F9FA;
+    --surface: #FFFFFF;
+    --border: #DCE3E6;
+    --text: #16222A;
+    --muted: #5B6B74;
+    --accent: #0E7490;
 }
 
-img {
+/* CSS Reset */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 1em;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    min-height: 100vh;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
     max-width: 100%;
 }
 
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+h1, h2, h3, h4, h5, h6,
+p {
+    overflow-wrap: break-word;
+}
+
+/* End CSS Reset  */
+
+/* Navbar Styling */
 header {
-    background-color: #E5E5E5;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
     display: flex;
     flex-direction: row;
-    padding: 0px 20px;
+    align-items: center;
     justify-content: space-between;
-    align-content: center;
-    margin: 0px;
+    padding: 4px 16px;
+    margin: 8px;
+    border-radius: 30px;
 }
-header ul li {
-    display: block;
-    margin: 0px 5px;
-}
+
 header ul {
     display: flex;
     flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+    gap: 8px;
+    padding: 0px;
+    max-width: 400px;
+    margin: 10px auto;
 }
+
+header ul li {
+    display: block;
+    flex: 1;
+    text-align: center;
+    font-size: clamp(0.95rem, 0.85rem + 0.5vw, 1.1rem);
+}
+
+header ul li a {
+    display: block;
+    padding: 10px 8px;
+    border-radius: 999px;
+    color: var(--text);
+    transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+header ul li a:hover {
+    color: var(--accent);
+    background-color: var(--bg);
+}
+
+header ul li a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
 #navbar-name {
     display: none;
 }
@@ -31,30 +124,105 @@ header ul {
 
 /* Hero Section Styling */
 #hero {
-    padding: 20px;
+    margin: 0px auto;
+    padding: 30px;
     display: grid;
     grid-template-columns: 2fr 1fr;
+    max-width: 670px;
 }
 
 #hero h2 {
-    font-size: 2rem;
+    font-size: calc(3rem + 1.4vw);
+    margin: 0px;
+}
+
+#hero div.introduction {
+    display: flex;
+    flex-direction: column;
+
 }
 
 #hero .descriptor {
-    font-size: 0.8rem;
+    font-size: (2rem + 0.8vw);
+    color: var(--muted);
+}
 
+#hero div.image-container {
+    max-width: 200px;
+    align-content: center;
+    justify-content: center;
 }
 
 #hero-profile-pic {
-    border: 2px solid black;
+    border: 2px solid var(--accent);
     border-radius: 50%;
     overflow: hidden;
     margin: auto auto;
 
 }
 
+.hero-links {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: 2px solid var(--accent);
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-solid {
+    background-color: var(--accent);
+    color: var(--surface);
+}
+
+.btn-solid:hover {
+    background-color: var(--text);
+    border-color: var(--text);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--accent);
+}
+
+.btn-outline:hover {
+    background-color: var(--accent);
+    color: var(--surface);
+}
+
+.btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* Main Contents */
 
 
+
+
+@media screen and (max-width: 420px) {
+    header {
+        padding: 4px 8px;
+        margin: 6px;
+    }
+
+    header ul {
+        gap: 0px;
+    }
+
+    header ul li a {
+        padding: 10px 4px;
+    }
+}
 
 @media screen and (width >= 800px) {
 
