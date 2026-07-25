@@ -5,40 +5,106 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Portfolio Website">
     <title>Ian Park</title>
-    <link href="/styles.css" rel="stylesheet">
-    <script async src="/script.js"></script>
+    <link href="styles.css" rel="stylesheet">
+    <script async src="script.js"></script>
   </head>
   <body>
-    <!-- nav bar -->
-    <header>
-      <h1 id="navbar-name">Ian Park</h1> <!-- Remove this in  -->
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/blog">Blog</a></li>
-        <li><a href="/projects/">Projects</a></li>
-      </ul>
-    </header>
-
-    <!-- main section -->
-    <article>
-      <!-- hero section -->
-      <section id="hero">
-        <div class="introduction">
-          <p class="descriptor"><span>Computer Science</span> <span>@ University of Michigan</span></p>
-          <h2>Ian Park</h2>
-          <!-- <p class="descriptor">Early learn</p> -->
-          <div class="hero-links">
-            <a href="https://www.github.com/gosapa/" target="_blank" class="btn btn-solid">Github</a>
-            <a href="#" target="_blank" class="btn btn-outline">Resume</a>
+    <main>
+      <h1>Ian Park</h1>
+      <nav><a href="#">Blogs</a></nav>
+      <section id="about">
+        <h2></h2>
+        I'm currently a rising sophomore at the University of Michigan currently
+        studying computer science. I'm interested in learning the powerful applications
+        of computing methods and its foundations.
+      </section>
+      <section id="projects">
+        <h2>Projects</h2>
+        <article> <!-- Project #1 -->
+          <div class="topic-line">
+            <img src="/" alt="logo"/>
+            <em>IMC Prosperity 4</em><span class="role">Lead Software Engineer</span>
           </div>
-        </div>
-        <div class="image-container">
-          <img id="hero-profile-pic" src="/assets/images/ip.jpeg" alt="placeholder"/>
-        </div>
+          <div class="description">
+            <p>
+              I competed in the IMC Prosperity 4 global trading competition and
+              got top 8% out of 18,803 teams. As the lead software engineer, I
+              developed the trading dashboard and backtester, also implementing
+              the mathematic algorithm. I also tested out fully automatic
+              strategy development
+              with <a href="https://www.github.com/gosapa/">agents</a>.
+            </p>
+          </div>
+        </article>
+        <article> <!-- Project #2 -->
+          <div class="topic-line">
+            <img src="/" alt="logo"/>
+            <em>Dylan - LLM Powered Coding Assitant</em><span class="role">Co-Founder, Backend Engineer</span>
+          </div>
+          <div class="description">
+            <p>
+              Developed a interface for LLM that has context of a repo (predates
+              cursor). As the backend developer, I utilized firebase, chromaDB
+              to maximize the relevance.
+            </p>
+          </div>
+        </article>
+        <article> <!-- Project #3 -->
+          <div class="topic-line">
+            <img src="/" alt="logo"/>
+            <em>Spinning Donut</em><span class="role">Developer</span>
+          </div>
+          <div class="description">
+            <p>
+              Created a simple spinning donut.
+            </p>
+          </div>
+        </article>
+        <article> <!-- Project #4 -->
+          <div class="topic-line">
+            <img src="/" alt="logo"/>
+            <em>Gaze-Controlled Keyboard</em><span class="role">Developer</span>
+          </div>
+          <div class="description">
+            <p>
+              Created a <a href="https://www.optitype.app/">gaze-controlled
+              keyboard</a> for patients with paralysis who can't communicate.
+            </p>
+          </div>
+        </article>
       </section>
-      <section id="main-contents">
+      <section id="experiences">
+        <h2>Work Experience</h2>
+        <article> <!-- Work Experience #1 -->
+          <div clpass="topic-line">
+            <img src="/" alt="logo" />
+            <em>University of Michigan Computational Biology</em><span class="role">Student Researcher</span>
+          </div>
+          <div class="description">
+            <p>
+              Currently building a pipeline for GRN inference.
+            </p>
+          </div>
+        </article>
+        <article> <!-- Work Experience #2 -->
+          <div clpass="topic-line">
+            <img src="/" alt="logo" />
+            <em>Admin/Interpreter to UNC/CFC/USFK Command Sergeant Major</em><span class="role">KATUSA</span>
+          </div>
+          <div class="description">
+            <p>
+              Served for 18 months at the United States Forces Korea
+              Headquarters as the admin/interpreter to the CSM. <!-- TODO: Add images -->
+            </p>
+          </div>
+        </article>
+      </section>
+      <section id="contacts">
+        <h2>Contacts</h2>
+        <article>
+        </article>
+      </section>
+    </main>
 
-      </section>
-    </article>
   </body>
 </html>
