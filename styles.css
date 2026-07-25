@@ -22,3 +22,25 @@ main {
 h1 {
     color: var(--title);
 }
+
+h2 {
+    margin-bottom: 1.0rem;
+}
+
+em {
+    text-decoration: none;
+    font-style: normal;
+    font-weight: bold;
+}
+section {
+    margin-bottom: 2.6rem;
+}
+
+.topic-line {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    padding: 0.65rem 0.2rem;
+    font-size: 0.95rem;
+    width: 100%;
+}
