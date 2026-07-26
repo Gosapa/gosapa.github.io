@@ -116,18 +116,54 @@ section {
 
 .topic-line {
     cursor: pointer;
+    padding: 0.8em;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+}
+
+
+.topic-line:hover {
+    background-color: #D3D3D3;
 }
 
 .topic-line .subject {
     flex: 1;
 }
 
-#work-experience .topic-line .logo {
+#work-experience article .topic-line .logo {
 
 }
 
-#work-experience img.icon {
+#work-experience article img.expand-icon {
     height: 1.2em;
     width: 1.2em;
     transform: rotate(180deg);
+    transition: transform 0.3s ease;
 }
+
+#work-experience article[open] img.expand-icon {
+    transform: rotate(0deg);
+}
+
+#work-experience article .description {
+    display: none;
+}
+
+#work-experience article[open] .description {
+    display: block;
+}
+
+/* #work-experience article .description{ */
+/*     display: grid; */
+/*     grid-template-rows: 0fr; */
+/*     transition: grid-template-rows 0.3s ease; */
+/* } */
+
+/* #work-experience article[open] .description{ */
+/*     grid-template-rows: 1fr; */
+/* } */
+
+/* #work-experience .description > * { */
+/*     overflow: hidden; */
+/*     min-height: 0; */
+/* } */
