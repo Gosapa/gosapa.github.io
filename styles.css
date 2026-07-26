@@ -18,11 +18,6 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-.icon {
-    height: 1.5em;
-    width: 1.5em;
-}
-
 main {
     max-width: 680px;
     margin: 0 auto;
@@ -79,6 +74,19 @@ section {
 #projects .project-links {
     display: flex;
     flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+}
+
+#projects .project-links a {
+    display: flex;
+    align-items: center;
+}
+
+#projects .project-links a img {
+    display: block;
+    height: 1.5em;
+    width: 1.5em;
 }
 
 #projects .meta {
