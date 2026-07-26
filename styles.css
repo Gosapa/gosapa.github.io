@@ -2,7 +2,13 @@
     --title: #000000;
 }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+html {
+    scrollbar-gutter: stable;
+}
 
 /* img { */
 /*     max-width: 100%; */
@@ -175,3 +181,10 @@ section {
 /*     overflow: hidden; */
 /*     min-height: 0; */
 /* } */
+
+
+@media (max-width: 560px) {
+    #projects article {
+        grid-row-template: 1fr 7fr;
+    }
+}
