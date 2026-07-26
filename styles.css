@@ -18,14 +18,20 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
+.icon {
+    height: 1.5em;
+    width: 1.5em;
+}
+
 main {
-    max-width: 800px;
+    max-width: 680px;
     margin: 0 auto;
     padding: 5rem 1.5rem 3.5rem;
 }
 
 h1 {
     color: var(--title);
+    margin-bottom: 1.0rem;
 }
 
 h2 {
@@ -66,6 +72,15 @@ section {
     font-weight: 600;
 }
 
+#projects p.details {
+    margin-bottom: 1.05rem;
+}
+
+#projects .project-links {
+    display: flex;
+    flex-direction: row;
+}
+
 #projects .meta {
     margin: 0 0 0.2rem;
     font-size: 0.85rem;
@@ -99,10 +114,20 @@ section {
 
 }
 
+.topic-line {
+    cursor: pointer;
+}
+
 .topic-line .subject {
     flex: 1;
 }
 
 #work-experience .topic-line .logo {
 
+}
+
+#work-experience img.icon {
+    height: 1.2em;
+    width: 1.2em;
+    transform: rotate(180deg);
 }
