@@ -6,6 +6,9 @@
     <meta name="description" content="Portfolio Website">
     <title>Ian Park</title>
     <link href="styles.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&display=swap" rel="stylesheet">
     <script async src="script.js"></script>
   </head>
   <body>
@@ -26,11 +29,11 @@
       <section id="projects">
         <h2>Projects</h2>
         <article> <!-- Project #1 -->
-          <div class="topic-line">
-            <img src="/" alt="thumbnail"/>
-            <em>IMC Prosperity 4</em><span class="role">Lead Software Engineer</span>
+          <div class="thumb">
+            <img src="assets/images/imc-prosperity-dashboard.webp" alt="Trading dashboard showing live positions and PnL over time" width="960" height="600" loading="lazy"/>
           </div>
           <div class="description">
+            <h3>IMC Prosperity 4</h3>
             <p>
               I competed in the IMC Prosperity 4 global trading competition and
               got top 8% out of 18,803 teams. As the lead software engineer, I
@@ -41,49 +44,54 @@
             </p>
           </div>
         </article>
-        <article> <!-- Project #2 -->
-          <div class="topic-line">
-            <img src="/" alt="thumbnail"/>
-            <em>Dylan - LLM Powered Coding Assitant</em><span class="role">Co-Founder, Backend Engineer</span>
-          </div>
-          <div class="description">
-            <p>
-              Developed a interface for LLM that has context of a repo (predates
-              cursor). As the backend developer, I utilized firebase, chromaDB
-              to maximize the relevance.
-            </p>
-          </div>
-        </article>
-        <article> <!-- Project #3 -->
-          <div class="topic-line">
-            <img src="/" alt="thumbnail"/>
-            <em>Spinning Donut</em><span class="role">Developer</span>
-          </div>
-          <div class="description">
-            <p>
-              Created a simple spinning donut.
-            </p>
-          </div>
-        </article>
-        <article> <!-- Project #4 -->
-          <div class="topic-line">
-            <img src="/" alt="thumbnail"/>
-            <em>Gaze-Controlled Keyboard</em><span class="role">Developer</span>
-          </div>
-          <div class="description">
-            <p>
-              Created a <a href="https://www.optitype.app/">gaze-controlled
-              keyboard</a> for patients with paralysis who can't communicate.
-            </p>
-          </div>
-        </article>
+        <!-- <article> <\!-- Project #2 -\-> -->
+        <!--   <div class="topic-line"> -->
+        <!--     <img src="/" alt="thumbnail"/> -->
+        <!--   </div> -->
+        <!--   <div class="description"> -->
+        <!--     <em>Dylan - LLM Powered Coding Assitant</em> -->
+        <!--     <p> -->
+        <!--       Developed a interface for LLM that has context of a repo (predates -->
+        <!--       cursor). As the backend developer, I utilized firebase, chromaDB -->
+        <!--       to maximize the relevance. -->
+        <!--     </p> -->
+        <!--   </div> -->
+        <!-- </article> -->
+        <!-- <article> <\!-- Project #3 -\-> -->
+        <!--   <div class="topic-line"> -->
+        <!--     <img src="/" alt="thumbnail"/> -->
+        <!--   </div> -->
+        <!--   <div class="description"> -->
+        <!--     <em>Spinning Donut</em> -->
+        <!--     <p> -->
+        <!--       Created a simple spinning donut. -->
+        <!--     </p> -->
+        <!--   </div> -->
+        <!-- </article> -->
+        <!-- <article> <\!-- Project #4 -\-> -->
+        <!--   <div class="topic-line"> -->
+        <!--     <img src="/" alt="thumbnail"/> -->
+        <!--   </div> -->
+        <!--   <div class="description"> -->
+        <!--     <em>Gaze-Controlled Keyboard</em> -->
+        <!--     <p> -->
+        <!--       Created a <a href="https://www.optitype.app/">gaze-controlled -->
+        <!--         keyboard</a> for patients with paralysis who can't communicate. -->
+        <!--     </p> -->
+        <!--   </div> -->
+        <!-- </article> -->
       </section>
-      <section id="experiences">
+      <section id="work-experience">
         <h2>Work Experience</h2>
         <article> <!-- Work Experience #1 -->
-          <div clpass="topic-line">
-            <img src="/" alt="thumbnail" />
-            <em>University of Michigan Computational Biology</em><span class="role">Student Researcher</span>
+          <div class="topic-line">
+            <img class="logo" src="assets/logos/umich.svg" alt="" width="44" height="44"/>
+            <div class="subject">
+              <em>University of Michigan Computational Biology</em><br/><span class="role">Student Researcher</span> • <span class="period">March 2026 - Current</span>
+            </div>
+            <div>
+              ↓
+            </div>
           </div>
           <div class="description">
             <p>
@@ -91,18 +99,7 @@
             </p>
           </div>
         </article>
-        <article> <!-- Work Experience #2 -->
-          <div clpass="topic-line">
-            <img src="/" alt="thumbnail" />
-            <em>Admin/Interpreter to UNC/CFC/USFK Command Sergeant Major</em><span class="role">KATUSA</span>
-          </div>
-          <div class="description">
-            <p>
-              Served for 18 months at the United States Forces Korea
-              Headquarters as the admin/interpreter to the CSM. <!-- TODO: Add images -->
-            </p>
-          </div>
-        </article>
+
       </section>
     </main>
 
