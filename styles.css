@@ -50,7 +50,7 @@ section {
 
 #projects .thumb img {
     display: block;
-    width: 100%;
+    max-width: 100%;
     aspect-ratio: 16 / 10;
     object-fit: cover;
     border-radius: 8px;
@@ -61,9 +61,15 @@ section {
 }
 
 #projects h3 {
-    margin: 0 0 0.4rem;
-    font-size: 1rem;
+    margin: 0 0 0.2rem;
+    font-size: 1.05rem;
     font-weight: 600;
+}
+
+#projects .meta {
+    margin: 0 0 0.2rem;
+    font-size: 0.85rem;
+    color: #6b6b6b;
 }
 
 
