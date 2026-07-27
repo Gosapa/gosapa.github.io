@@ -168,7 +168,17 @@ section {
 }
 
 #work-experience article .description {
+    margin-left: 2rem;
+    margin-bottom: 1rem;
     display: none;
+}
+
+#work-experience article {
+    border-top: 1px solid #e5e5e5;
+}
+
+#work-experience article:last-child {
+    border-bottom: 1px solid #e5e5e5;
 }
 
 #work-experience article[open] .description {
