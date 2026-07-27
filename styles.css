@@ -130,25 +130,23 @@ section {
     align-items: center;
     gap: 0.8rem;
     width: 100%;
-}
-
-#work-experience article {
-
-}
-
-.topic-line {
     cursor: pointer;
     padding: 0.8em;
     border-radius: 5px;
     transition: background-color 0.2s ease;
 }
 
+#work-experience article {
 
-.topic-line:hover {
+}
+
+
+
+#work-experience .topic-line:hover {
     background-color: #D3D3D3;
 }
 
-.topic-line .subject {
+#work-experience .topic-line .subject {
     flex: 1;
 }
 
@@ -185,20 +183,16 @@ section {
     display: block;
 }
 
-/* #work-experience article .description{ */
-/*     display: grid; */
-/*     grid-template-rows: 0fr; */
-/*     transition: grid-template-rows 0.3s ease; */
-/* } */
+#education .topic-line {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.8rem;
+    width: 100%;
+    padding: 0.3em 0.8em;
+}
 
-/* #work-experience article[open] .description{ */
-/*     grid-template-rows: 1fr; */
-/* } */
 
-/* #work-experience .description > * { */
-/*     overflow: hidden; */
-/*     min-height: 0; */
-/* } */
 
 
 @media (max-width: 560px) {
