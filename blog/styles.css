@@ -1,0 +1,42 @@
+:root {
+    --title: #000000;
+}
+
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+html {
+    scrollbar-gutter: stable;
+}
+
+/* img { */
+/*     max-width: 100%; */
+/* } */
+
+body {
+    font-family: 'Literata', Georgia, serif;
+    font-size: 1rem;
+    line-height: 1.55rem;
+    /* color: #000000; */
+    background: #ffffff;
+    -webkit-font-smoothing: antialiased;
+}
+
+main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 5rem 1.5rem 3.5rem;
+}
+
+h1 {
+    margin-bottom: 0.5rem;
+}
+
+header {
+    margin-bottom: 1.2rem;
+}
+
+p + p{
+    margin-top: 1.5rem;
+}
