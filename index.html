@@ -23,9 +23,9 @@
       <section id="about">
         <h2>About</h2>
         <p>
-        I'm a rising sophomore at the University of Michigan
-        studying computer science. I'm interested in learning the powerful
-        applications of computing methods and their foundations.
+          I'm a rising sophomore at the University of Michigan
+          studying computer science. I'm interested in learning the powerful
+          applications of computing methods and their foundations.
         </p>
       </section>
       <!-- Project Section -->
@@ -43,7 +43,7 @@
               Built the team's backtester and dashboard, plus market-making and
               Black-Scholes options strategies. Ran six Claude subagents in
               parallel as an <a href="https://github.com/Gosapa/IMC-Prosperity-4/tree/agents/"
-              target="_blank">experiment</a>.
+                                target="_blank">experiment</a>.
             </p>
             <div class="project-links">
               <a href="https://github.com/Gosapa/IMC-Prosperity-4/" title="github repo" target="_blank"><img src="/assets/logos/github-icon.svg" class="icon"/></a>
@@ -119,16 +119,21 @@
           <div class="topic-line">
             <img class="logo" src="/assets/logos/umich.svg" alt="" width="44" height="44"/>
             <div class="subject">
-              <em>University of Michigan Computational Biology</em><br/><span class="role">Student Researcher</span> • <span class="period">March 2026 - Current</span>
+              <em>University of Michigan Computational Biology</em><br/><span class="role">Student Researcher</span> • <span class="period">April 2026 - Current</span>
             </div>
             <div>
               <img src="/assets/logos/collapse-arrow-icon.svg" alt="" class="expand-icon" />
             </div>
           </div>
           <div class="description">
-            <p>
-              Currently building a pipeline for GRN inference.
-            </p>
+            <ul>
+              <li>
+                Building gene regulatory network inference pipelines over a bulk-sequenced perturbation screen: 39,575 genes across 3,708 wells, each well either a perturbation or an empty vector control. pySCENIC and PSGRN implemented so far.
+              </li>
+              <li>
+                Also designing a benchmarking framework that scores inference methods against synthetic networks whose edges are known, since real screens come with no answer key.
+              </li>
+            </ul>            
           </div>
         </article>
 
@@ -179,6 +184,14 @@
           </div>
         </article>
       </section>
+      <dialog id="project-dialog" open>
+        <div class="dialog-inner">
+          <button type="button">&times;</button>
+          <h2 id="pd-title">This is Title!</h2>
+          <div class="dialog-body">This is dialogue body!!</div>
+        </div>
+      </dialog>
     </main>
+
   </body>
 </html>

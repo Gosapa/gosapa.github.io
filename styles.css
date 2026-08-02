@@ -52,6 +52,8 @@ section {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     gap: 1.5rem;
     align-items: start;
+    margin-top: 2.2rem;
+    position: relative;
 }
 
 #projects .thumb img {
@@ -60,10 +62,6 @@ section {
     aspect-ratio: 16 / 10;
     object-fit: cover;
     border-radius: 8px;
-}
-
-#projects article {
-    margin-top: 2.2rem;
 }
 
 #projects article + article {
@@ -204,4 +202,27 @@ section {
         grid-template-columns: 1fr;
         gap: 1rem;
     }
+}
+
+#project-dialog {
+    padding: 2rem;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    width: min(880px, 92vw);
+    max-height: 88vh;
+    opacity: 0;
+    overflow: auto;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.28);
+    translate: 0 8px;
+    transition:
+        opacity 0.25s ease,
+        translate 0.25s ease,
+        display 0.25s allow-discrete,
+        overlay 0.25s allow-discrete;
+}
+
+
+#project-dialog[open] {
+    opacity: 1;
 }
