@@ -204,7 +204,7 @@ html:has(dialog[open]) {
 }
 
 #project-dialog {
-    padding: 0rem;
+    padding: 1.5rem;
     margin: auto auto;
     background-color: #ffffff;
     border: none;
@@ -222,6 +222,14 @@ html:has(dialog[open]) {
     /*     overlay 0.25s allow-discrete; */
 }
 
+button#dialog-close-button {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    border: none;
+    background: none;
+    font-size: 2rem;
+}
 
 #project-dialog[open] {
     opacity: 1;

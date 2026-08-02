@@ -7,7 +7,7 @@
     "optitype":
     {
 	"title": "Optitype - Gaze Controlled Keyboard",
-	"description-long": "Gaze is imprecise, so a normal key grid does not work. Selection is a narrowing tree instead: the root splits into groups, each group into about six leaves. Arity varies where it should, and the Korean root splits three ways. That costs one extra step per character and buys targets large enough to hit reliably. Blink confirmation runs through an edge-triggered latch. `canBlink` re-arms only once the eye has reopened, so a slow blink cannot fire twice. Layouts are declarative data templates, so a new language or command set is a new file rather than new logic. Korean composes jamo into syllables through Hangul.js. Face tracking runs on MediaPipe FaceMesh in the browser. Nothing is uploaded, nothing is installed, any laptop webcam works. Next step is getting it in front of hospitals."
+	"description-long": "Gaze is imprecise, so a normal key grid does not work. Selection is a narrowing tree instead: the root splits into groups, each group into about six leaves. Arity varies where it should, and the Korean root splits three ways. That costs one extra step per character and buys targets large enough to hit reliably. Blink confirmation runs through an edge-triggered latch. `canBlink` re-arms only once the eye has reopened, so a slow blink cannot fire twice. Layouts are declarative data templates, so a new language or command set is a new file rather than new logic. Korean composes jamo into syllables through Hangul.js. Face tracking runs on MediaPipe FaceMesh in the browser. Nothing is uploaded, nothing is installed, any laptop webcam works.\n\nNext step is getting it in front of hospitals."
     }
 }
 

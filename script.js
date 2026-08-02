@@ -30,7 +30,7 @@ document.querySelector('#projects').addEventListener('click', async (e) => {
 })
 const dialog = document.getElementById("project-dialog");
 dialog.returnValue = "hello";
-const dialogClose = document.getElementById("close-button");
+const dialogClose = document.getElementById("dialog-close-button");
 
 
 dialogClose.addEventListener('click', () => {
