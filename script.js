@@ -10,11 +10,22 @@ document.querySelector('#work-experience').addEventListener('click', (e) => {
 });
 
 // Dialog related codes
-document.querySelector('#projects').addEventListener('click', (e) => {
+document.querySelector('#projects').addEventListener('click', async (e) => {
+    console.log(e.target);
     const project = e.target.closest('.project-content');
     if (!project) {
 	return;
     }
+    const data = await projectDataReady;
+    const entry = data[project.dataset.projectId];
+
+    if (!entry) {
+	console.log("No entry found");
+	return;
+    }
+    console.log(`${entry.title}`);
+    dialog.querySelector('#dialog-title').textContent = entry.title;
+    dialog.querySelector('.dialog-body').textContent = entry["description-long"];
     dialog.showModal();
 })
 const dialog = document.getElementById("project-dialog");
@@ -33,16 +44,12 @@ dialog.addEventListener('cancel', (event) => {
     dialog.returnValue = "";
 });
 
-fetchProjectData();
+const projectDataReady = fetchProjectData();
+
 async function fetchProjectData() {
-    try {
-	const response = await fetch('./project-data.json');
-	if (!response.ok) {
-	    throw new Error("Http error");
-	}
-	const data = await response.json();
-	console.log(data);
-    } catch (error) {
-	console.error("Could not load json.", error);
+    const response = await fetch('./project-data.json');
+    if (!response.ok) {
+	throw new Error("Http error");
     }
+    return response.json();
 }
