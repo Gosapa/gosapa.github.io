@@ -134,11 +134,6 @@ section {
     transition: background-color 0.2s ease;
 }
 
-#work-experience article {
-
-}
-
-
 
 #work-experience .topic-line:hover {
     background-color: #D3D3D3;
@@ -204,8 +199,13 @@ section {
     }
 }
 
+html:has(dialog[open]) {
+    overflow: hidden; /* Block scrolling when dialog is open */
+}
+
 #project-dialog {
-    padding: 2rem;
+    padding: 0rem;
+    margin: auto auto;
     background-color: #ffffff;
     border: none;
     border-radius: 12px;
@@ -214,15 +214,16 @@ section {
     opacity: 0;
     overflow: auto;
     box-shadow: 0 24px 60px rgba(0,0,0,0.28);
-    translate: 0 8px;
-    transition:
-        opacity 0.25s ease,
-        translate 0.25s ease,
-        display 0.25s allow-discrete,
-        overlay 0.25s allow-discrete;
+    /* translate: 0 8px; */
+    /* transition: */
+    /*     opacity 0.25s ease, */
+    /*     translate 0.25s ease, */
+    /*     display 0.25s allow-discrete, */
+    /*     overlay 0.25s allow-discrete; */
 }
 
 
 #project-dialog[open] {
     opacity: 1;
 }
+

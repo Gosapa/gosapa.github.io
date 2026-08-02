@@ -31,7 +31,7 @@
       <!-- Project Section -->
       <section id="projects">
         <h2>Projects</h2>
-        <article> <!-- Project #1 -->
+        <article class="project-content" project-id="imc-prosperity-4"> <!-- Project #1 -->
           <div class="thumb">
             <img src="/assets/images/imc-prosperity-dashboard.webp" alt="Trading dashboard showing live positions and PnL over time"  loading="lazy"/> <!-- width="960" height="600" -->
           </div>
@@ -50,7 +50,7 @@
             </div>
           </div>
         </article>
-        <article> <!-- Project #2 -->
+        <article class="project-content" project-id=""> <!-- Project #2 -->
           <div class="thumb">
             <img src="/assets/images/optitype-thumbnail.png" alt="Demo image of a gaze-controlled keyboard"  loading="lazy"/> <!-- width="960" height="600" -->
           </div>
@@ -69,7 +69,7 @@
             </div>
           </div>
         </article>
-        <article> <!-- Project #3 -->
+        <article class="project-content"> <!-- Project #3 -->
           <div class="thumb">
             <img src="/assets/images/dylan.png" alt="Demo image of Dylan"  loading="lazy"/> <!-- width="960" height="600" -->
           </div>
@@ -184,9 +184,10 @@
           </div>
         </article>
       </section>
-      <dialog id="project-dialog" open>
+
+      <dialog id="project-dialog">
         <div class="dialog-inner">
-          <button type="button">&times;</button>
+          <button id="close-button">&times;</button>
           <h2 id="pd-title">This is Title!</h2>
           <div class="dialog-body">This is dialogue body!!</div>
         </div>
